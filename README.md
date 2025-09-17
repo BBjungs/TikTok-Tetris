@@ -71,7 +71,7 @@ pip install pygame numpy TikTokLive
 เปิดไฟล์ `tiktok_tetris_sound.py` และแก้ไขค่าต่อไปนี้ตามต้องการ:
 
 ```python
-TIKTOK_USERNAME = "jinny279403"  # เช่น "yourname" หรือ "@yourname"
+TIKTOK_USERNAME = "ชื่อ tiktok"  # เช่น "yourname" หรือ "@yourname"
 WINDOW_W, WINDOW_H = 300, 600
 CELL_SIZE = 20
 FPS = 60
